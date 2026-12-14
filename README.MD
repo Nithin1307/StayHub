@@ -16,19 +16,19 @@ StayHub is a multi-hotel management platform that allows customers to explore ho
 
 ### 🔐 Login
 
-![Login Page](screenshots/login.png)
+![Login Page](./screenshots/login.png)
 
 ### 🏨 Hotels
 
-![Hotels Page](screenshots/hotels.png)
+![Hotels Page](./screenshots/hotels.png)
 
 ### 🛏️ Room Details
 
-![Room Details](screenshots/room-details.png)
+![Room Details](./screenshots/room-details.png)
 
 ### 📊 Admin Dashboard
 
-![Admin Dashboard](screenshots/admin-dashboard.png)
+![Admin Dashboard](./screenshots/admin-dashboard.png)
 
 ## ✨ Features
 
